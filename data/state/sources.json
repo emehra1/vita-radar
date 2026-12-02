@@ -1,6 +1,6 @@
 {
   "biopharma-dive": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       10,
@@ -36,7 +36,7 @@
     ]
   },
   "fierce-biotech": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       25,
@@ -60,9 +60,9 @@
       25,
       25,
       25,
+      0,
+      0,
       25,
-      0,
-      0,
       25,
       25,
       25,
@@ -72,7 +72,7 @@
     ]
   },
   "fierce-pharma": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       25,
@@ -96,11 +96,11 @@
       25,
       25,
       25,
-      25,
       0,
       0,
       25,
       0,
+      25,
       25,
       25,
       25,
@@ -108,7 +108,7 @@
     ]
   },
   "stat": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       20,
@@ -144,7 +144,7 @@
     ]
   },
   "endpoints": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       24,
@@ -180,7 +180,7 @@
     ]
   },
   "lifescivc": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       15,
@@ -216,7 +216,7 @@
     ]
   },
   "owlposting": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       20,
@@ -253,7 +253,7 @@
   },
   "decodingbio": {
     "lastSuccessAt": "2026-11-26",
-    "consecutiveFailures": 4,
+    "consecutiveFailures": 5,
     "recentCounts": [
       0,
       0,
@@ -276,11 +276,11 @@
       0,
       0,
       0,
-      0,
       20,
       20,
       0,
       20,
+      0,
       0,
       0,
       0,
@@ -288,7 +288,7 @@
     ]
   },
   "ruxandra": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       20,
@@ -324,7 +324,7 @@
     ]
   },
   "centuryofbio": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       20,
@@ -360,10 +360,9 @@
     ]
   },
   "nature-biotech": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
-      8,
       8,
       8,
       8,
@@ -392,11 +391,12 @@
       8,
       8,
       8,
+      8,
       8
     ]
   },
   "nature-aging": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -432,7 +432,7 @@
     ]
   },
   "nature-methods": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -468,13 +468,13 @@
     ]
   },
   "sdn-physician-scientists": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       25,
       25,
-      25,
       0,
+      25,
       25,
       25,
       25,
@@ -504,12 +504,11 @@
     ]
   },
   "gates-cambridge-news": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       0,
       0,
-      0,
       1,
       1,
       1,
@@ -536,11 +535,12 @@
       1,
       1,
       1,
-      1
+      1,
+      0
     ]
   },
   "pdsoros-news": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       0,
@@ -576,7 +576,7 @@
     ]
   },
   "schmidt-news": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       1,
@@ -595,7 +595,7 @@
       1,
       1,
       1,
-      1,
+      0,
       0,
       0,
       0,
@@ -612,10 +612,9 @@
     ]
   },
   "nih-guide-nofo": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
-      3,
       1,
       1,
       2,
@@ -644,14 +643,14 @@
       3,
       3,
       3,
+      4,
       4
     ]
   },
   "lever-convergent": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
-      26,
       26,
       26,
       26,
@@ -680,11 +679,12 @@
       32,
       32,
       32,
+      32,
       32
     ]
   },
   "lever-retro": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       9,
@@ -715,16 +715,15 @@
       9,
       9,
       9,
-      9,
+      10,
       10
     ]
   },
   "ashby-insitro": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       14,
-      14,
       15,
       15,
       15,
@@ -747,6 +746,7 @@
       14,
       14,
       14,
+      12,
       12,
       12,
       12,
@@ -756,10 +756,9 @@
     ]
   },
   "gh-recursion": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
-      11,
       9,
       9,
       9,
@@ -783,6 +782,7 @@
       16,
       16,
       16,
+      17,
       17,
       17,
       17,
@@ -793,7 +793,7 @@
   },
   "gh-variantbio": {
     "lastSuccessAt": "2026-09-17",
-    "consecutiveFailures": 74,
+    "consecutiveFailures": 75,
     "recentCounts": [
       0,
       0,
@@ -828,7 +828,7 @@
     ]
   },
   "gh-newlimit": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       17,
@@ -838,7 +838,6 @@
       17,
       17,
       17,
-      17,
       16,
       16,
       16,
@@ -855,6 +854,7 @@
       13,
       13,
       13,
+      15,
       15,
       15,
       15,
@@ -864,14 +864,13 @@
     ]
   },
   "gh-altoslabs": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
       18,
       18,
       18,
       18,
-      18,
       17,
       17,
       17,
@@ -889,6 +888,7 @@
       19,
       19,
       19,
+      17,
       17,
       17,
       17,
@@ -900,10 +900,9 @@
     ]
   },
   "gh-calicolabs": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
-      21,
       20,
       20,
       20,
@@ -932,14 +931,14 @@
       21,
       21,
       21,
-      23
+      23,
+      32
     ]
   },
   "gh-arcinstitute": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
-      27,
       27,
       27,
       27,
@@ -968,14 +967,14 @@
       21,
       21,
       21,
-      20
+      20,
+      21
     ]
   },
   "gh-arcadiascience": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
-      6,
       6,
       5,
       5,
@@ -1004,14 +1003,14 @@
       12,
       12,
       12,
+      11,
       11
     ]
   },
   "gh-beamtx": {
-    "lastSuccessAt": "2026-12-01",
+    "lastSuccessAt": "2026-12-02",
     "consecutiveFailures": 0,
     "recentCounts": [
-      42,
       42,
       42,
       40,
@@ -1040,7 +1039,8 @@
       35,
       35,
       35,
-      34
+      34,
+      33
     ]
   }
 }
