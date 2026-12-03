@@ -7,10 +7,10 @@
     "lastStatus": 200
   },
   "gates-cambridge-us": {
-    "hash": "7565b58f9463ff0e",
+    "hash": "eda174519752b3e6",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-02",
-    "length": 3001,
+    "lastChanged": "2026-12-03",
+    "length": 2976,
     "lastStatus": 200
   },
   "hertz-fellowship": {
@@ -77,10 +77,10 @@
     "lastStatus": 200
   },
   "broad-bbps": {
-    "hash": "824e06618e99e3f4",
+    "hash": "61b07f94f7bb7bd7",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-02",
-    "length": 5141,
+    "lastChanged": "2026-12-03",
+    "length": 5147,
     "lastStatus": 200
   }
 }
