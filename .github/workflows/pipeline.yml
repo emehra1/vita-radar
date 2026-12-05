@@ -1,41 +1,14 @@
 name: Radar pipeline
 
-# Generate the digest, build the calendar feed, commit both, email one. All in
-# ONE workflow, because commits made with the default GITHUB_TOKEN do not
-# trigger other workflows — a separate `on: push` email job would simply never
-# fire, and would look like it was working.
-#
-# There is no Pages job. The site is phase 2; today the email and the .ics ARE
-# the product, and the repo is the database.
+# Generate and publish the data and calendar for the combined daily digest.
+# Standalone scheduled delivery remains available until Biotech Insights takes over.
 
 on:
   schedule:
-    # 10:47 America/New_York, and every part of that is deliberate.
-    #
-    # The timezone key is new: Actions cron gained timezone support (GA
-    # 2026-03-19), which retires the old dual-cron EST/EDT hack — two crons an
-    # hour apart plus a guard step that exits on the wrong one. That hack was
-    # the single most-misread thing in the sibling repo. A deadline tracker is
-    # read at breakfast, and "breakfast" is a local-time concept, so the
-    # schedule should be written in the reader's zone rather than translated
-    # twice a year by hand.
-    #
-    # :47 rather than :00 because :00 is peak queue time for GitHub's scheduler
-    # and delays of tens of minutes are normal there. Staggered off the sibling
-    # project's "17 11 * * *" for a different reason: two digests arriving in
-    # the same minute from the same sender get threaded together by Gmail, and a
-    # collapsed thread is how a countdown strip stops being seen.
-    - cron: "47 10 * * *"
+    # Build the email inputs before the combined 9 a.m. Eastern delivery.
+    - cron: "47 5 * * *"
       timezone: America/New_York
-    # Catch-up. GitHub drops scheduled runs outright under load — not delays
-    # them, drops them — and a missed morning is a day of the ladder that never
-    # rang. A second attempt six hours later is safe rather than duplicative
-    # because the run is idempotent per CALENDAR DAY: run.ts refuses to
-    # regenerate an existing digest without --force, and send-email.ts refuses
-    # to resend one that carries `emailedAt`. So on a normal day this run does
-    # the work of finding out there is nothing to do, and on a dropped-cron day
-    # it is the whole product.
-    - cron: "47 16 * * *"
+    - cron: "47 8 * * *"
       timezone: America/New_York
   workflow_dispatch:
     inputs:
@@ -283,7 +256,26 @@ jobs:
           cache: npm
       - run: npm ci
 
-      - name: Send digest
+      - id: delivery
+        name: Check which workflow owns scheduled delivery
+        env:
+          SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '' }}
+        run: |
+          if [ "$SCHEDULED" != 1 ]; then
+            echo "legacy=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          url="https://raw.githubusercontent.com/emehra1/biotech-insights/main/config/combined-digest-active.json"
+          response="$(curl -sS -m 15 --retry 2 -o /tmp/combined-digest-active.json \
+            -w '%{http_code}' "$url?run=$GITHUB_RUN_ID")"
+          case "$response" in
+            200) jq -e '.scheduled == true' /tmp/combined-digest-active.json > /dev/null ;;
+            404) echo "legacy=true" >> "$GITHUB_OUTPUT" ;;
+            *) echo "Could not verify the scheduled sender (HTTP $response)"; exit 1 ;;
+          esac
+
+      - name: Send standalone digest
+        if: steps.delivery.outputs.legacy == 'true'
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
@@ -310,7 +302,7 @@ jobs:
       # failing here would file a "Radar email failing" issue about an email
       # sitting in the reader's inbox.
       - name: Record that the digest was emailed
-        if: success()
+        if: success() && steps.delivery.outputs.legacy == 'true'
         run: >-
           bash scripts/commit-data.sh
           "data: mark digest emailed [skip ci]"
