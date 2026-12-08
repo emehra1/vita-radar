@@ -49,10 +49,10 @@
     "lastStatus": 200
   },
   "hhmi-gilliam": {
-    "hash": "27362387325e01d8",
+    "hash": "8eb26acc0cd96c72",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-01",
-    "length": 19975,
+    "lastChanged": "2026-12-07",
+    "length": 20026,
     "lastStatus": 200
   },
   "ardd-2026": {
@@ -77,10 +77,10 @@
     "lastStatus": 200
   },
   "broad-bbps": {
-    "hash": "457e04e4ec5c7449",
+    "hash": "393066d1984bfd04",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-04",
-    "length": 5107,
+    "lastChanged": "2026-12-07",
+    "length": 5031,
     "lastStatus": 200
   }
 }
