@@ -7,10 +7,10 @@
     "lastStatus": 200
   },
   "gates-cambridge-us": {
-    "hash": "351e45ae99edd362",
+    "hash": "dcf214d935d60929",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-08",
-    "length": 2970,
+    "lastChanged": "2026-12-10",
+    "length": 2952,
     "lastStatus": 200
   },
   "hertz-fellowship": {
@@ -49,10 +49,10 @@
     "lastStatus": 200
   },
   "hhmi-gilliam": {
-    "hash": "8eb26acc0cd96c72",
+    "hash": "5c35a1b4e307efb4",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-07",
-    "length": 20026,
+    "lastChanged": "2026-12-10",
+    "length": 20028,
     "lastStatus": 200
   },
   "ardd-2026": {
@@ -77,10 +77,10 @@
     "lastStatus": 200
   },
   "broad-bbps": {
-    "hash": "d89bbaa224dd0094",
+    "hash": "9e38dcf94d2d1c46",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-09",
-    "length": 5023,
+    "lastChanged": "2026-12-10",
+    "length": 4853,
     "lastStatus": 200
   }
 }
