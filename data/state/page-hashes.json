@@ -70,17 +70,17 @@
     "lastStatus": 200
   },
   "age-annual-2027": {
-    "hash": "ae8ed34f7b323c1c",
+    "hash": "0f0c38fe07f1396c",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-10-12",
-    "length": 2310,
+    "lastChanged": "2026-12-15",
+    "length": 2295,
     "lastStatus": 200
   },
   "broad-bbps": {
-    "hash": "22c3e8aa2fd2a951",
+    "hash": "b23e8674f1a39971",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-12",
-    "length": 4789,
+    "lastChanged": "2026-12-15",
+    "length": 4829,
     "lastStatus": 200
   }
 }
