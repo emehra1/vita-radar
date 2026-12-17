@@ -7,10 +7,10 @@
     "lastStatus": 200
   },
   "gates-cambridge-us": {
-    "hash": "44aaab67c785e6a8",
+    "hash": "cab7aceac9590ae6",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-16",
-    "length": 2918,
+    "lastChanged": "2026-12-17",
+    "length": 2901,
     "lastStatus": 200
   },
   "hertz-fellowship": {
@@ -35,10 +35,10 @@
     "lastStatus": 200
   },
   "nucleate-activator-us": {
-    "hash": "47c0fa407a12cb50",
+    "hash": "52f5d0ca0915ab52",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-16",
-    "length": 3652,
+    "lastChanged": "2026-12-17",
+    "length": 3671,
     "lastStatus": 200
   },
   "activate-fellowship": {
@@ -77,10 +77,10 @@
     "lastStatus": 200
   },
   "broad-bbps": {
-    "hash": "b23e8674f1a39971",
+    "hash": "c3ea5034bdd04414",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-15",
-    "length": 4829,
+    "lastChanged": "2026-12-17",
+    "length": 4827,
     "lastStatus": 200
   }
 }
