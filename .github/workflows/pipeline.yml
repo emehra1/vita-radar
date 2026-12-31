@@ -5,10 +5,11 @@ name: Radar pipeline
 
 on:
   schedule:
-    # Build the email inputs before the combined 9 a.m. Eastern delivery.
-    - cron: "47 5 * * *"
+    # Build the email inputs well ahead of the combined 8:00 a.m. Eastern delivery,
+    # leaving hours of buffer for GitHub Actions cron jitter. run.ts is idempotent per day.
+    - cron: "17 1 * * *"
       timezone: America/New_York
-    - cron: "47 8 * * *"
+    - cron: "43 5 * * *"
       timezone: America/New_York
   workflow_dispatch:
     inputs:
