@@ -7,9 +7,9 @@
     "lastStatus": 200
   },
   "gates-cambridge-us": {
-    "hash": "4086ea8785607812",
+    "hash": "3007c9d8edd76665",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-21",
+    "lastChanged": "2027-01-01",
     "length": 2887,
     "lastStatus": 200
   },
@@ -35,9 +35,9 @@
     "lastStatus": 200
   },
   "nucleate-activator-us": {
-    "hash": "52f5d0ca0915ab52",
+    "hash": "bd9f7a0d8e2e0199",
     "firstSeen": "2026-09-06",
-    "lastChanged": "2026-12-17",
+    "lastChanged": "2027-01-01",
     "length": 3671,
     "lastStatus": 200
   },

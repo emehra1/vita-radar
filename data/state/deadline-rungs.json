@@ -7,8 +7,10 @@
   "keystone-epigenetics-2027": 0,
   "cshl-biology-of-genomes-2027": 60,
   "age-annual-2027": 60,
-  "jpm-week-2027": 14,
+  "jpm-week-2027": 10,
   "nucleate-activator-us": 0,
   "scmethyl-manuscript": 180,
-  "uraf-contact": 10
+  "uraf-contact": 10,
+  "grc-epigenetics-2027": 365,
+  "mcat": 365
 }
